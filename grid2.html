@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: o;
+    }
+
+    .container{
+        height: 90vh;
+        border: 5px solid red;
+        display: grid;
+        grid-template-columns: repeat (auto-fit,minmax 3,1fr);
+        grid-template-rows: repeat(4,1fr);
+        grid-template-areas: 
+        "header1 header1 header1"
+        "sidebar content1 content1"
+        "sidebar content2 content3"
+        "footer footer footer";
+        gap: 20px;
+
+
+    }
+    .container div{
+        border: 2px solid yellow;
+        padding: 50px;
+        
+    }
+    .first{
+        grid-area: header1;
+        background-color: brown;
+    }
+    .second{
+        grid-area: sidebar;
+        background-color: red;
+    }
+    .third{
+        grid-area: content1;
+        background-color: green;
+
+    }
+    .four{
+        grid-area: content2;
+        background-color: rgb(20, 194, 194);
+    }
+    .five{
+        grid-area:content3;
+        background-color: greenyellow;
+
+    }
+    .six{
+        grid-area:footer;
+        background-color: blue;
+        
+    
+    }
+
+</style>
+<body>
+    <div class="container">
+        <div class="first">Header</div>
+        <div class="second">Sidebar</div>
+        <div class="third">Content1</div>
+        <div class="four">Content2</div>
+        <div class="five">Content3</div>
+        <div class="six">Footer</div>
+        
+    </div>
+      
+</body>
+</html>
